@@ -1,11 +1,11 @@
 /* Nom complet */
-nom=Jean Dupont
+nom=willshow
 
 /* Titre professionnel */
 titre=Développeur Web
 
 /* Email de contact */
-email=jean.dupont@email.com
+email=willshowibrahim99@gamil.com
 
 /* Téléphone */
 telephone= 00227 ........
