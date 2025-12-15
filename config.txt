@@ -14,7 +14,7 @@ telephone= 87205141 ........
 ville=Niamey, Niger
 
 /* Couleur du thème (bleu, vert, rouge, violet) */
-couleur=rouge
+couleur=violet
 
 /* Afficher la section compétences (true/false) */
 afficher_competences=true
