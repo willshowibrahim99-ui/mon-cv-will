@@ -8,13 +8,13 @@ titre=Développeur Web
 email=willshowibrahim99@gamil.com
 
 /* Téléphone */
-telephone= 00227 ........
+telephone= 87205141 ........
 
 /* Ville */
 ville=Niamey, Niger
 
 /* Couleur du thème (bleu, vert, rouge, violet) */
-couleur=bleu
+couleur=rouge
 
 /* Afficher la section compétences (true/false) */
 afficher_competences=true

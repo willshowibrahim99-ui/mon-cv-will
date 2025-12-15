@@ -4,4 +4,5 @@
 - Travail d'équipe
 - Communication
 - Analyse de donnees
--ML
+- ML
+- Gestion des projets
